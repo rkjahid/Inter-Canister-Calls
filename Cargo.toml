@@ -1,0 +1,3 @@
+[workspace]
+members = ["caller", "counter"]
+resolver = "2"
